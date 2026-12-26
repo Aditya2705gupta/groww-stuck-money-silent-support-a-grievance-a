@@ -1,0 +1,181 @@
+ticket_id,issue_type,stuck_money,owner_team,first_channel,amount_inr,opened,age_hours,next_update_due,update_overdue,customer_contacts,risk_score,escalate,queue_rank
+440,us_stocks_funds,True,US stocks ops,chat,35800.0,2026-10-11 09:30:00,1826.5,2026-11-02 06:14:00,True,9,66.0,True,1
+2130,us_stocks_funds,True,US stocks ops,chat,102000.0,2026-11-20 19:25:00,856.6,2026-12-07 23:14:00,True,8,65.0,True,2
+2322,us_stocks_funds,True,US stocks ops,email,55500.0,2026-11-24 14:47:00,765.2,2026-12-23 23:49:00,True,7,73.0,True,3
+2339,stuck_funds,True,Payments ops,chat,22800.0,2026-11-25 09:43:00,746.3,2026-12-07 15:31:00,True,8,58.0,True,4
+2366,stuck_funds,True,Payments ops,chat,6500.0,2026-11-25 15:14:00,740.8,2026-12-11 20:53:00,True,9,54.0,True,5
+2378,stuck_funds,True,Payments ops,email,35300.0,2026-11-26 07:42:00,724.3,2026-11-28 01:06:00,True,9,75.0,True,6
+2384,us_stocks_funds,True,US stocks ops,chat,51700.0,2026-11-26 22:16:00,709.7,2026-12-14 14:16:00,True,8,68.0,True,7
+2530,us_stocks_funds,True,US stocks ops,chat,167800.0,2026-11-29 22:54:00,637.1,2026-12-05 09:46:00,True,9,68.0,True,8
+2549,us_stocks_funds,True,US stocks ops,chat,70800.0,2026-11-30 19:44:00,616.3,2026-12-26 22:01:00,False,8,68.0,True,9
+2618,stuck_funds,True,Payments ops,chat,2000.0,2026-12-02 16:42:00,571.3,2026-12-05 14:33:00,True,6,69.0,True,10
+2804,us_stocks_funds,True,US stocks ops,chat,25100.0,2026-12-05 21:18:00,494.7,2026-12-13 11:17:00,True,6,74.0,True,11
+2869,missing_holdings,True,Demat ops,chat,6200.0,2026-12-06 08:21:00,483.7,2026-12-18 18:43:00,True,8,68.0,True,12
+2903,missing_holdings,True,Demat ops,chat,21900.0,2026-12-07 18:55:00,449.1,2026-12-09 02:48:00,True,8,54.0,True,13
+2929,us_stocks_funds,True,US stocks ops,email,7900.0,2026-12-07 20:28:00,447.5,2026-12-11 01:08:00,True,6,65.0,True,14
+2990,missing_holdings,True,Demat ops,email,51500.0,2026-12-08 13:44:00,430.3,2026-12-13 22:18:00,True,5,75.0,True,15
+2982,stuck_funds,True,Payments ops,email,14800.0,2026-12-08 18:41:00,425.3,2026-12-10 07:15:00,True,7,65.0,True,16
+3028,us_stocks_funds,True,US stocks ops,email,44800.0,2026-12-09 20:37:00,399.4,2026-12-13 05:21:00,True,7,75.0,True,17
+3021,us_stocks_funds,True,US stocks ops,email,29600.0,2026-12-09 22:48:00,397.2,2026-12-12 13:04:00,True,7,75.0,True,18
+3083,us_stocks_funds,True,US stocks ops,chat,60900.0,2026-12-10 18:28:00,377.5,2026-12-20 22:19:00,True,4,78.0,True,19
+3054,missing_holdings,True,Demat ops,chat,249800.0,2026-12-10 20:38:00,375.4,2026-12-15 19:29:00,True,7,68.0,True,20
+3116,missing_holdings,True,Demat ops,chat,11400.0,2026-12-11 07:21:00,364.7,2026-12-27 03:07:00,False,6,58.0,True,21
+3130,us_stocks_funds,True,US stocks ops,chat,71900.0,2026-12-11 21:31:00,350.5,2026-12-13 03:43:00,True,8,65.0,True,22
+3181,missing_holdings,True,Demat ops,email,39900.0,2026-12-12 12:55:00,335.1,2026-12-14 13:07:00,True,6,75.0,True,23
+3144,missing_holdings,True,Demat ops,email,22200.0,2026-12-12 20:34:00,327.4,2026-12-20 06:57:00,True,8,65.0,True,24
+3216,missing_holdings,True,Demat ops,chat,22300.0,2026-12-13 08:13:00,315.8,2026-12-25 21:30:00,True,5,54.0,True,25
+3217,us_stocks_funds,True,US stocks ops,email,41900.0,2026-12-13 20:53:00,303.1,2026-12-16 23:23:00,True,5,75.0,True,26
+3251,us_stocks_funds,True,US stocks ops,callback,24900.0,2026-12-14 14:00:00,286.0,2026-12-25 10:27:00,True,8,65.0,True,27
+3246,us_stocks_funds,True,US stocks ops,email,22500.0,2026-12-14 16:58:00,283.0,2026-12-17 19:36:00,True,7,65.0,True,28
+3236,missing_holdings,True,Demat ops,email,136000.0,2026-12-14 17:40:00,282.3,2026-12-23 03:25:00,True,8,77.0,True,29
+3286,stuck_funds,True,Payments ops,chat,18100.0,2026-12-15 08:19:00,267.7,2026-12-17 08:53:00,True,6,58.0,True,30
+3289,stuck_funds,True,Payments ops,callback,10800.0,2026-12-15 12:08:00,263.9,2026-12-18 01:46:00,True,6,67.0,True,31
+3315,us_stocks_funds,True,US stocks ops,chat,23200.0,2026-12-15 15:23:00,260.6,2026-12-18 09:05:00,True,6,58.0,True,32
+3348,stuck_funds,True,Payments ops,email,50800.0,2026-12-16 13:27:00,238.6,2026-12-23 21:10:00,True,6,73.0,True,33
+3341,missing_holdings,True,Demat ops,email,20100.0,2026-12-16 20:47:00,231.2,2026-12-21 11:07:00,True,6,63.0,True,34
+3401,stuck_funds,True,Payments ops,email,4200.0,2026-12-17 07:03:00,221.0,2026-12-20 12:50:00,True,5,65.0,True,35
+3386,us_stocks_funds,True,US stocks ops,callback,26600.0,2026-12-17 08:27:00,219.6,2026-12-26 00:20:00,True,5,73.0,True,36
+3389,us_stocks_funds,True,US stocks ops,email,29000.0,2026-12-17 10:25:00,217.6,2026-12-21 04:35:00,True,6,73.0,True,37
+3403,us_stocks_funds,True,US stocks ops,email,340800.0,2026-12-17 11:58:00,216.0,2026-12-25 10:10:00,True,6,73.0,True,38
+3423,stuck_funds,True,Payments ops,chat,12300.0,2026-12-17 16:16:00,211.7,2026-12-20 19:58:00,True,6,58.0,True,39
+3384,us_stocks_funds,True,US stocks ops,chat,51800.0,2026-12-17 17:08:00,210.9,2026-12-27 00:17:00,False,6,65.0,True,40
+3438,us_stocks_funds,True,US stocks ops,chat,148100.0,2026-12-18 17:32:00,186.5,2026-12-27 09:51:00,False,6,63.0,True,41
+3489,us_stocks_funds,True,US stocks ops,chat,13600.0,2026-12-19 07:11:00,172.8,2026-12-27 09:14:00,False,5,54.0,True,42
+3499,us_stocks_funds,True,US stocks ops,chat,9200.0,2026-12-19 08:40:00,171.3,2026-12-26 07:40:00,True,4,52.0,True,43
+3487,stuck_funds,True,Payments ops,chat,9400.0,2026-12-19 12:33:00,167.5,2026-12-27 10:27:00,False,5,69.0,True,44
+3481,missing_holdings,True,Demat ops,chat,71800.0,2026-12-19 12:57:00,167.1,2026-12-21 07:35:00,True,6,68.0,True,45
+3480,missing_holdings,True,Demat ops,callback,13600.0,2026-12-19 13:19:00,166.7,2026-12-21 16:07:00,True,6,63.0,True,46
+3490,us_stocks_funds,True,US stocks ops,chat,10500.0,2026-12-19 16:41:00,163.3,2026-12-23 00:54:00,True,6,69.0,True,47
+3537,us_stocks_funds,True,US stocks ops,email,22000.0,2026-12-20 08:01:00,148.0,2026-12-22 04:00:00,True,4,57.0,True,48
+3523,missing_holdings,True,Demat ops,callback,27100.0,2026-12-20 11:28:00,144.5,2026-12-21 14:40:00,True,4,64.0,True,49
+3550,us_stocks_funds,True,US stocks ops,email,73500.0,2026-12-20 14:58:00,141.0,2026-12-25 00:18:00,True,5,68.0,True,50
+3564,us_stocks_funds,True,US stocks ops,chat,13500.0,2026-12-20 15:40:00,140.3,2026-12-21 22:56:00,True,5,58.0,True,51
+3547,stuck_funds,True,Payments ops,chat,52600.0,2026-12-20 18:27:00,137.6,2026-12-25 06:56:00,True,6,68.0,True,52
+3538,us_stocks_funds,True,US stocks ops,email,58800.0,2026-12-20 19:18:00,136.7,2026-12-21 22:40:00,True,4,68.0,True,53
+3530,missing_holdings,True,Demat ops,callback,12100.0,2026-12-20 19:16:00,136.7,2026-12-27 03:42:00,False,4,57.0,True,54
+3539,stuck_funds,True,Payments ops,chat,26400.0,2026-12-20 20:58:00,135.0,2026-12-26 01:41:00,True,6,74.0,True,55
+3548,us_stocks_funds,True,US stocks ops,chat,17900.0,2026-12-20 21:23:00,134.6,2026-12-22 04:32:00,True,7,58.0,True,56
+3618,us_stocks_funds,True,US stocks ops,chat,27300.0,2026-12-21 08:51:00,123.2,2026-12-22 21:15:00,True,5,75.0,True,57
+3577,stuck_funds,True,Payments ops,chat,63000.0,2026-12-21 09:12:00,122.8,2026-12-27 01:57:00,False,3,63.0,True,58
+3574,us_stocks_funds,True,US stocks ops,email,16100.0,2026-12-21 10:56:00,121.1,2026-12-23 11:20:00,True,5,65.0,True,59
+3601,stuck_funds,True,Payments ops,email,26000.0,2026-12-21 11:02:00,121.0,2026-12-24 15:36:00,True,4,68.0,True,60
+3617,missing_holdings,True,Demat ops,chat,42600.0,2026-12-21 11:38:00,120.4,2026-12-22 17:42:00,True,5,68.0,True,61
+3606,stuck_funds,True,Payments ops,email,3900.0,2026-12-21 16:00:00,116.0,2026-12-23 05:32:00,True,4,65.0,True,62
+3566,stuck_funds,True,Payments ops,chat,24800.0,2026-12-21 19:35:00,112.4,2026-12-26 19:58:00,False,5,66.0,True,63
+3592,stuck_funds,True,Payments ops,email,13200.0,2026-12-21 19:35:00,112.4,2026-12-24 17:05:00,True,2,67.0,True,64
+3591,missing_holdings,True,Demat ops,callback,42000.0,2026-12-21 22:53:00,109.1,2026-12-24 21:13:00,True,4,68.0,True,65
+3649,stuck_funds,True,Payments ops,chat,17000.0,2026-12-22 07:23:00,100.6,2026-12-25 02:40:00,True,3,58.0,True,66
+3654,us_stocks_funds,True,US stocks ops,chat,9600.0,2026-12-22 08:28:00,99.5,2026-12-27 08:44:00,False,2,56.0,True,67
+3635,missing_holdings,True,Demat ops,chat,35600.0,2026-12-22 09:46:00,98.2,2026-12-27 04:21:00,False,4,68.0,True,68
+3676,us_stocks_funds,True,US stocks ops,chat,143900.0,2026-12-22 11:56:00,96.1,2026-12-23 23:52:00,True,3,78.0,True,69
+3644,stuck_funds,True,Payments ops,chat,64500.0,2026-12-22 15:26:00,92.6,2026-12-23 16:39:00,True,3,65.0,True,70
+3651,stuck_funds,True,Payments ops,chat,25300.0,2026-12-22 15:28:00,92.5,2026-12-23 16:24:00,True,4,65.0,True,71
+3653,stuck_funds,True,Payments ops,email,69900.0,2026-12-22 15:53:00,92.1,2026-12-24 18:44:00,True,2,73.0,True,72
+3667,us_stocks_funds,True,US stocks ops,chat,22900.0,2026-12-22 17:49:00,90.2,2026-12-26 11:57:00,True,3,54.0,True,73
+3628,missing_holdings,True,Demat ops,email,75200.0,2026-12-22 18:06:00,89.9,2026-12-23 21:10:00,True,2,66.0,True,74
+3655,stuck_funds,True,Payments ops,chat,4500.0,2026-12-22 21:10:00,86.8,2026-12-25 06:46:00,True,4,52.0,True,75
+3640,stuck_funds,True,Payments ops,email,11600.0,2026-12-22 21:56:00,86.1,2026-12-26 21:30:00,False,4,65.0,True,76
+3705,stuck_funds,True,Payments ops,email,58400.0,2026-12-23 11:31:00,72.5,2026-12-25 15:05:00,True,4,68.0,True,77
+3714,missing_holdings,True,Demat ops,email,25900.0,2026-12-23 13:01:00,71.0,2026-12-26 12:00:00,False,3,75.0,False,78
+3715,missing_holdings,True,Demat ops,callback,8600.0,2026-12-23 15:38:00,68.4,2026-12-26 12:04:00,False,2,51.0,False,79
+3688,missing_holdings,True,Demat ops,chat,26300.0,2026-12-23 19:24:00,64.6,2026-12-26 22:09:00,False,3,66.0,False,80
+3708,us_stocks_funds,True,US stocks ops,chat,54600.0,2026-12-23 21:07:00,62.9,2026-12-26 14:55:00,False,4,65.0,False,81
+3700,missing_holdings,True,Demat ops,email,158100.0,2026-12-23 22:41:00,61.3,2026-12-26 14:48:00,False,5,77.0,False,82
+3719,us_stocks_funds,True,US stocks ops,chat,69500.0,2026-12-23 22:54:00,61.1,2026-12-25 06:26:00,True,2,66.0,False,83
+3759,missing_holdings,True,Demat ops,chat,35200.0,2026-12-24 07:08:00,52.9,2026-12-26 04:54:00,True,4,65.0,False,84
+3726,us_stocks_funds,True,US stocks ops,email,68200.0,2026-12-24 07:28:00,52.5,2026-12-26 19:03:00,False,2,73.0,False,85
+3728,stuck_funds,True,Payments ops,email,9100.0,2026-12-24 09:25:00,50.6,2026-12-25 23:28:00,True,2,65.0,False,86
+3753,stuck_funds,True,Payments ops,chat,7700.0,2026-12-24 09:52:00,50.1,2026-12-27 04:43:00,False,5,69.0,False,87
+3740,stuck_funds,True,Payments ops,email,34300.0,2026-12-24 11:08:00,48.9,2026-12-26 05:16:00,True,2,77.0,False,88
+3727,missing_holdings,True,Demat ops,chat,24000.0,2026-12-24 11:27:00,48.6,2026-12-26 10:53:00,True,4,54.0,False,89
+3758,missing_holdings,True,Demat ops,chat,55800.0,2026-12-24 11:47:00,48.2,2026-12-27 03:33:00,False,4,68.0,False,90
+3725,stuck_funds,True,Payments ops,chat,3200.0,2026-12-24 16:39:00,43.4,2026-12-26 01:07:00,True,3,69.0,False,91
+3765,missing_holdings,True,Demat ops,email,36000.0,2026-12-24 16:45:00,43.3,2026-12-25 19:00:00,True,2,68.0,False,92
+3724,stuck_funds,True,Payments ops,email,9200.0,2026-12-24 17:45:00,42.3,2026-12-26 14:02:00,False,3,69.0,False,93
+3746,stuck_funds,True,Payments ops,chat,10800.0,2026-12-24 18:18:00,41.7,2026-12-26 07:04:00,True,3,58.0,False,94
+3750,stuck_funds,True,Payments ops,callback,21100.0,2026-12-24 19:54:00,40.1,2026-12-25 22:51:00,True,1,51.0,False,95
+3752,stuck_funds,True,Payments ops,chat,5400.0,2026-12-24 21:25:00,38.6,2026-12-26 15:20:00,False,3,58.0,False,96
+3741,missing_holdings,True,Demat ops,email,108500.0,2026-12-24 21:56:00,38.1,2026-12-26 07:13:00,True,2,77.0,False,97
+3760,stuck_funds,True,Payments ops,chat,16400.0,2026-12-24 22:35:00,37.4,2026-12-26 12:32:00,False,2,58.0,False,98
+3742,stuck_funds,True,Payments ops,callback,6400.0,2026-12-24 22:42:00,37.3,2026-12-27 04:40:00,False,2,57.0,False,99
+3777,stuck_funds,True,Payments ops,email,44500.0,2026-12-25 09:11:00,26.8,2026-12-27 03:23:00,False,2,77.0,False,100
+3798,missing_holdings,True,Demat ops,chat,26000.0,2026-12-25 10:15:00,25.8,2026-12-27 06:14:00,False,3,65.0,False,101
+3795,missing_holdings,True,Demat ops,chat,9400.0,2026-12-25 12:09:00,23.9,2026-12-26 13:19:00,False,1,,False,102
+3815,missing_holdings,True,Demat ops,chat,177500.0,2026-12-25 12:37:00,23.4,2026-12-26 19:40:00,False,2,,False,103
+3776,missing_holdings,True,Demat ops,chat,23500.0,2026-12-25 15:12:00,20.8,2026-12-27 08:32:00,False,3,,False,104
+3773,us_stocks_funds,True,US stocks ops,chat,423200.0,2026-12-25 18:18:00,17.7,2026-12-27 08:19:00,False,2,,False,105
+3783,missing_holdings,True,Demat ops,chat,18500.0,2026-12-25 18:53:00,17.1,2026-12-26 19:54:00,False,1,,False,106
+3804,stuck_funds,True,Payments ops,email,47100.0,2026-12-25 20:07:00,15.9,2026-12-27 00:30:00,False,2,,False,107
+3793,stuck_funds,True,Payments ops,chat,6000.0,2026-12-25 20:52:00,15.1,2026-12-26 21:33:00,False,3,,False,108
+3778,us_stocks_funds,True,US stocks ops,email,75900.0,2026-12-25 21:04:00,14.9,2026-12-27 02:01:00,False,2,,False,109
+3806,missing_holdings,True,Demat ops,chat,26900.0,2026-12-25 21:07:00,14.9,2026-12-27 03:02:00,False,2,,False,110
+3800,stuck_funds,True,Payments ops,chat,18200.0,2026-12-25 21:44:00,14.3,2026-12-27 11:53:00,False,2,,False,111
+3823,stuck_funds,True,Payments ops,chat,30000.0,2026-12-25 22:20:00,13.7,2026-12-27 02:07:00,False,1,,False,112
+3805,stuck_funds,True,Payments ops,chat,8400.0,2026-12-25 22:35:00,13.4,2026-12-26 23:22:00,False,1,,False,113
+3827,stuck_funds,True,Payments ops,email,14800.0,2026-12-26 07:31:00,4.5,2026-12-27 11:17:00,False,1,,False,114
+3826,stuck_funds,True,Payments ops,chat,7600.0,2026-12-26 07:33:00,4.5,2026-12-27 07:33:00,False,1,,False,115
+3828,stuck_funds,True,Payments ops,chat,23100.0,2026-12-26 09:02:00,3.0,2026-12-27 09:02:00,False,1,,False,116
+3839,missing_holdings,True,Demat ops,chat,75200.0,2026-12-26 09:33:00,2.5,2026-12-27 09:33:00,False,1,,False,117
+3834,us_stocks_funds,True,US stocks ops,email,34800.0,2026-12-26 09:57:00,2.1,2026-12-27 09:57:00,False,1,,False,118
+3842,stuck_funds,True,Payments ops,chat,5200.0,2026-12-26 10:12:00,1.8,2026-12-27 10:12:00,False,1,,False,119
+3838,us_stocks_funds,True,US stocks ops,email,51200.0,2026-12-26 10:18:00,1.7,2026-12-27 10:18:00,False,1,,False,120
+3830,stuck_funds,True,Payments ops,chat,53500.0,2026-12-26 10:37:00,1.4,2026-12-27 10:37:00,False,1,,False,121
+3841,missing_holdings,True,Demat ops,chat,58200.0,2026-12-26 11:11:00,0.8,2026-12-27 11:58:00,False,1,,False,122
+3843,stuck_funds,True,Payments ops,email,18900.0,2026-12-26 11:38:00,0.4,2026-12-27 11:38:00,False,1,,False,123
+3825,us_stocks_funds,True,US stocks ops,email,45400.0,2026-12-26 11:43:00,0.3,2026-12-27 11:43:00,False,1,,False,124
+2934,activation,False,KYC ops,chat,0.0,2026-12-07 19:29:00,448.5,2026-12-23 18:17:00,True,7,33.0,True,125
+3195,activation,False,KYC ops,email,0.0,2026-12-13 12:52:00,311.1,2026-12-15 19:49:00,True,6,39.0,True,126
+3237,activation,False,KYC ops,chat,0.0,2026-12-14 10:00:00,290.0,2026-12-15 20:15:00,True,4,33.0,True,127
+3260,activation,False,KYC ops,email,0.0,2026-12-14 11:07:00,288.9,2026-12-19 04:31:00,True,5,44.0,True,128
+3405,activation,False,KYC ops,chat,0.0,2026-12-17 15:21:00,212.7,2026-12-24 23:21:00,True,6,30.0,True,129
+3470,activation,False,KYC ops,callback,0.0,2026-12-18 10:19:00,193.7,2026-12-22 22:14:00,True,4,31.0,True,130
+3521,activation,False,KYC ops,chat,0.0,2026-12-19 08:32:00,171.5,2026-12-22 15:49:00,True,7,41.0,True,131
+3526,activation,False,KYC ops,chat,0.0,2026-12-20 20:55:00,135.1,2026-12-27 01:43:00,False,5,32.0,True,132
+3551,activation,False,KYC ops,chat,0.0,2026-12-20 21:02:00,135.0,2026-12-26 01:25:00,True,5,30.0,True,133
+3576,activation,False,KYC ops,chat,0.0,2026-12-21 10:06:00,121.9,2026-12-23 06:13:00,True,5,33.0,True,134
+3571,activation,False,KYC ops,chat,0.0,2026-12-21 10:15:00,121.8,2026-12-23 18:26:00,True,3,30.0,True,135
+3620,activation,False,KYC ops,chat,0.0,2026-12-21 19:38:00,112.4,2026-12-24 12:39:00,True,4,32.0,True,136
+3666,activation,False,KYC ops,email,0.0,2026-12-22 21:14:00,86.8,2026-12-24 11:19:00,True,3,42.0,True,137
+3710,activation,False,KYC ops,email,0.0,2026-12-23 07:11:00,76.8,2026-12-25 10:45:00,True,3,44.0,True,138
+3702,activation,False,KYC ops,email,0.0,2026-12-23 08:02:00,76.0,2026-12-25 00:47:00,True,3,44.0,True,139
+3709,activation,False,KYC ops,chat,0.0,2026-12-23 14:40:00,69.3,2026-12-26 12:21:00,False,2,28.0,False,140
+3713,other,False,Support desk,email,0.0,2026-12-23 15:34:00,68.4,2026-12-24 15:34:00,True,4,41.0,False,141
+3687,activation,False,KYC ops,chat,0.0,2026-12-23 17:24:00,66.6,2026-12-25 07:54:00,True,4,33.0,False,142
+3679,activation,False,KYC ops,chat,0.0,2026-12-23 21:15:00,62.8,2026-12-25 03:20:00,True,2,32.0,False,143
+3703,activation,False,KYC ops,chat,0.0,2026-12-23 22:26:00,61.6,2026-12-25 04:08:00,True,3,33.0,False,144
+3699,activation,False,KYC ops,email,0.0,2026-12-23 22:53:00,61.1,2026-12-26 15:05:00,False,2,41.0,False,145
+3755,activation,False,KYC ops,chat,0.0,2026-12-24 07:04:00,52.9,2026-12-25 08:18:00,True,2,30.0,False,146
+3769,login,False,App support,chat,0.0,2026-12-24 08:11:00,51.8,2026-12-25 09:45:00,True,2,30.0,False,147
+3732,activation,False,KYC ops,chat,0.0,2026-12-24 10:16:00,49.7,2026-12-25 11:41:00,True,2,30.0,False,148
+3722,activation,False,KYC ops,chat,0.0,2026-12-24 17:40:00,42.3,2026-12-27 10:36:00,False,3,33.0,False,149
+3757,activation,False,KYC ops,email,0.0,2026-12-24 18:17:00,41.7,2026-12-26 10:25:00,True,2,44.0,False,150
+3736,activation,False,KYC ops,chat,0.0,2026-12-24 19:46:00,40.2,2026-12-26 17:21:00,False,3,33.0,False,151
+3729,activation,False,KYC ops,chat,0.0,2026-12-24 20:37:00,39.4,2026-12-25 22:41:00,True,2,28.0,False,152
+3762,other,False,Support desk,email,0.0,2026-12-24 22:14:00,37.8,2026-12-26 03:32:00,True,3,29.0,False,153
+3784,activation,False,KYC ops,chat,0.0,2026-12-25 10:21:00,25.7,2026-12-26 20:45:00,False,3,41.0,False,154
+3790,activation,False,KYC ops,email,0.0,2026-12-25 10:58:00,25.0,2026-12-26 21:43:00,False,2,44.0,False,155
+3791,activation,False,KYC ops,chat,0.0,2026-12-25 12:02:00,24.0,2026-12-26 13:21:00,False,2,,False,156
+3818,activation,False,KYC ops,email,0.0,2026-12-25 12:23:00,23.6,2026-12-27 01:17:00,False,1,,False,157
+3809,login,False,App support,chat,0.0,2026-12-25 12:57:00,23.1,2026-12-26 14:21:00,False,1,,False,158
+3787,other,False,Support desk,email,0.0,2026-12-25 13:06:00,22.9,2026-12-26 17:44:00,False,2,,False,159
+3788,activation,False,KYC ops,email,0.0,2026-12-25 13:09:00,22.9,2026-12-26 16:28:00,False,1,,False,159
+3811,login,False,App support,email,0.0,2026-12-25 13:43:00,22.3,2026-12-26 22:39:00,False,2,,False,161
+3803,other,False,Support desk,email,0.0,2026-12-25 15:07:00,20.9,2026-12-26 15:07:00,False,1,,False,162
+3808,other,False,Support desk,callback,0.0,2026-12-25 15:20:00,20.7,2026-12-27 09:07:00,False,2,,False,163
+3813,activation,False,KYC ops,email,0.0,2026-12-25 16:55:00,19.1,2026-12-26 16:55:00,False,3,,False,164
+3799,activation,False,KYC ops,chat,0.0,2026-12-25 16:59:00,19.0,2026-12-26 18:54:00,False,1,,False,165
+3774,other,False,Support desk,email,0.0,2026-12-25 18:17:00,17.7,2026-12-27 08:55:00,False,3,,False,166
+3816,activation,False,KYC ops,chat,0.0,2026-12-25 20:50:00,15.2,2026-12-26 21:18:00,False,3,,False,167
+3785,login,False,App support,email,0.0,2026-12-25 20:58:00,15.0,2026-12-27 07:39:00,False,2,,False,168
+3821,other,False,Support desk,chat,0.0,2026-12-25 21:34:00,14.4,2026-12-27 03:03:00,False,2,,False,169
+3801,activation,False,KYC ops,email,0.0,2026-12-25 22:01:00,14.0,2026-12-27 01:27:00,False,1,,False,170
+3819,other,False,Support desk,callback,0.0,2026-12-25 22:55:00,13.1,2026-12-27 11:38:00,False,2,,False,171
+3837,login,False,App support,email,0.0,2026-12-26 07:15:00,4.8,2026-12-27 07:15:00,False,1,,False,172
+3831,activation,False,KYC ops,email,0.0,2026-12-26 08:25:00,3.6,2026-12-27 08:25:00,False,1,,False,173
+3833,activation,False,KYC ops,email,0.0,2026-12-26 08:28:00,3.5,2026-12-27 08:28:00,False,1,,False,174
+3840,activation,False,KYC ops,chat,0.0,2026-12-26 08:29:00,3.5,2026-12-27 09:59:00,False,1,,False,174
+3836,other,False,Support desk,email,0.0,2026-12-26 08:35:00,3.4,2026-12-27 08:35:00,False,1,,False,176
+3844,activation,False,KYC ops,chat,0.0,2026-12-26 09:26:00,2.6,2026-12-27 10:46:00,False,1,,False,177
+3829,activation,False,KYC ops,chat,0.0,2026-12-26 09:30:00,2.5,2026-12-27 09:30:00,False,1,,False,178
+3835,login,False,App support,email,0.0,2026-12-26 10:02:00,2.0,2026-12-27 10:02:00,False,1,,False,179
+3832,login,False,App support,email,0.0,2026-12-26 10:48:00,1.2,2026-12-27 10:48:00,False,1,,False,180

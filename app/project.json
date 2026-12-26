@@ -1,0 +1,32 @@
+{
+  "track": "data",
+  "teardown": "phone",
+  "dataSource": {
+    "kind": "synthetic",
+    "urls": [
+      "https://itunes.apple.com/in/rss/customerreviews/page=1/id=1404871703/sortby=mostrecent/json",
+      "https://groww.in/investor-charters-and-grievance",
+      "https://www.nseindia.com/sitemap.xml"
+    ],
+    "why": "Synthetic grievance tickets: on 2026-12-26 Apple's robots.txt disallowed the review feed, Groww's grievance reports load from cmsapi.groww.in whose robots.txt returns 403, and NSE timed out on scripted requests."
+  },
+  "title": "Stuck-money tickets age 4.7x worse: a 72-hour ageing tracker for Groww support",
+  "summary": "Groww customers whose shares or money go missing wait in chat with no ticket age, owner or promised date. I built a SQL and Python ageing tracker on a synthetic sample of 3,844 tickets: 589 of every 1,000 stuck-money tickets were still open after 72 hours, against 126 for other issues.",
+  "pitch": "I built a support ageing tracker for Groww: in a synthetic sample shaped to recent reviews, 589 of 1,000 stuck-money tickets stay open past 72 hours, against 126 for other issues. One queue, one promised next update.",
+  "headlineMetric": "Unresolved after 72 h per 1,000 tickets: 589 stuck money vs 126 other issues (synthetic sample)",
+  "skills": [
+    "SQL",
+    "Python",
+    "Machine learning",
+    "Tableau",
+    "Customer empathy",
+    "Product thinking",
+    "Business analysis"
+  ],
+  "intro": {
+    "problem": "When shares or money go missing on Groww, the customer waits in chat with no ticket age, owner or date for the next update.",
+    "evidence": "At least 5 dated app-store reviews from Oct to Dec 2026: a 30-minute chat with no reply, shares missing with no record, US-stock money stuck for 13 days.",
+    "solution": "One ageing tracker by issue type: the team sees the oldest, highest-rupee tickets first, and the customer sees the same age, owner and next promised update.",
+    "tryFirst": "Tap a ticket in the \"With the fix\" phone, then flip to the Groww team view and change the promise to 48 hours."
+  }
+}

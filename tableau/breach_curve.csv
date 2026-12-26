@@ -1,0 +1,11 @@
+sla_hours,issue_group,tickets,per_1000
+24,Stuck money,1276,900.0
+24,Other issues,2506,364.0
+48,Stuck money,1263,719.0
+48,Other issues,2477,201.0
+72,Stuck money,1241,589.0
+72,Other issues,2448,126.0
+120,Stuck money,1212,414.0
+120,Other issues,2373,68.0
+168,Stuck money,1174,296.0
+168,Other issues,2316,43.0

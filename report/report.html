@@ -6,24 +6,149 @@
   <style>
     @page { margin: 18mm; }
     body { font: 11pt/1.5 Georgia, serif; color: #222; max-width: 680px; margin: 0 auto; }
-    h1 { font-size: 22pt; margin: 0 0 4px; }
-    h2 { font: 600 13pt Helvetica, Arial, sans-serif; margin: 24px 0 6px; }
+    h1 { font-size: 21pt; line-height: 1.2; margin: 0 0 6px; }
+    h2 { font: 600 13pt Helvetica, Arial, sans-serif; margin: 22px 0 6px; }
     .sub, .note { font: 9pt Helvetica, Arial, sans-serif; color: #666; }
-    table { border-collapse: collapse; width: 100%; font: 9.5pt Helvetica, Arial, sans-serif; }
+    table { border-collapse: collapse; width: 100%; font: 9.5pt Helvetica, Arial, sans-serif; margin: 6px 0 4px; }
     th, td { border-bottom: 1px solid #ddd; padding: 5px 8px; text-align: left; }
+    td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
     img { max-width: 100%; }
+    .big { font: 600 30pt Helvetica, Arial, sans-serif; margin: 10px 0 0; }
+    .big small { font: 11pt Helvetica, Arial, sans-serif; color: #444; display: block; }
+    .page { page-break-before: always; }
+    blockquote { margin: 8px 0; padding-left: 12px; border-left: 3px solid #ccc; color: #444; }
+    li { margin-bottom: 4px; }
   </style>
 </head>
 <body>
-  <h1>Stuck money, silent support: a grievance and stuck-funds ageing tracker by issue type</h1>
-  <p class="sub">An independent project on Groww by Aditya Gupta, NSUT. Synthetic data.</p>
-  <h2>Problem</h2><p>REPLACE: problem and public evidence.</p>
-  <h2>The customer</h2><p>REPLACE: who feels it, where in their journey, real quotes.</p>
-  <h2>Product thinking</h2><p>REPLACE: why this first, success and guardrail metrics, smallest version, trade-off.</p>
-  <h2>Approach</h2><p>REPLACE: data, SQL, model, prototype.</p>
-  <h2>Findings</h2><p>REPLACE: numbers from the code, with a table or chart.</p>
-  <h2>Recommendation</h2><p>REPLACE: what to change, who owns it, expected impact, how to test it.</p>
-  <h2>How I used AI</h2><p>REPLACE: what Claude generated, what was checked by hand, one correction.</p>
+  <h1>Stuck-money tickets age 4.7x worse: a 72-hour ageing tracker for Groww support</h1>
+  <p class="sub">An independent project on Groww by Aditya Gupta, NSUT. Synthetic data shaped to public reviews; the numbers are illustrative, not Groww's.</p>
+
+  <h2>The question</h2>
+  <p>How many support tickets are still unresolved after 72 hours, per 1,000 tickets, and is it worse when the
+  customer's money or shares are stuck? The CX operations lead and the grievance team would ask this every
+  morning: a stuck-money case left to age is the one most likely to go to a grievance officer or to SEBI SCORES.</p>
+  <p class="big">589 vs 126<small>stuck-money vs other tickets per 1,000 still unresolved after 72 hours (synthetic sample of 3,844 tickets, 1 Oct to 26 Dec 2026)</small></p>
+
+  <h2>Problem</h2>
+  <p>Groww's Play listing claims 24x7 support, and its grievance route is email or ticket, then escalation officers on
+  weekdays. No in-app resolution time is shown. App-store reviews from October to December 2026 describe the gap:</p>
+  <ul>
+    <li>15 Dec 2026: waited 30 minutes in chat, no reply, left the chat.</li>
+    <li>14 Dec 2026: shares missing from the portfolio; support said there was no record.</li>
+    <li>8 Dec 2026: chat, emails and callbacks with no proper response (114 people found it helpful).</li>
+    <li>24 Nov 2026: US-stock money stuck; told 3 days, then 5; money deducted for 13 days with no way to see where it was stuck.</li>
+    <li>23 Oct 2026: account activation unresolved for days.</li>
+  </ul>
+  <p>Developer replies on 8, 14 and 15 Dec still point users to email and a ticket ID. The GR-1 assistant expanded on
+  28 Nov 2026 covers research and orders, not support cases. (Source: RESEARCH.md problem log row 1 and row 8,
+  checked 26 Dec 2026; grievance route: <a href="https://groww.in/investor-charters-and-grievance">groww.in/investor-charters-and-grievance</a>.)</p>
+
+  <h2>The customer</h2>
+  <p>An investor whose shares or money have gone missing. They open chat, wait, are asked to email with a ticket ID,
+  then chase on chat, email and callback. At no point do they see how old the ticket is, who owns it, or when they
+  will hear back. The money is the reason they are anxious; the silence is the reason they keep chasing.</p>
+
+  <div class="page"></div>
+  <h2>Data</h2>
+  <p>Real ticket data is private, and the public sources failed on 26 Dec 2026 (Apple's robots.txt disallows the
+  review feed, Groww's grievance reports load from an API whose robots.txt returns 403, NSE timed out). So the
+  sample is synthetic, generated with a fixed seed in <code>generate_dataset.py</code>:</p>
+  <table>
+    <tr><th>Table</th><th class="n">Rows</th><th>What it holds</th></tr>
+    <tr><td>tickets</td><td class="n">3,844</td><td>issue type, stuck money (yes/no), rupees stuck, first channel, owner team, opened, resolved</td></tr>
+    <tr><td>contacts</td><td class="n">20,776</td><td>every customer and agent message, its channel, and whether it was a template reply</td></tr>
+    <tr><td>risk_scores</td><td class="n">2,037</td><td>escalation-risk score for tickets still open at 24 hours</td></tr>
+  </table>
+  <p>Assumptions, all in the generator: about 42 tickets a day, 15% more from December; stuck money is 34% of tickets
+  (missing holdings, stuck funds, US stocks funds); median hours to resolve per type; some cases "stall" with a slow
+  first reply and few updates; customers chase about once a day, then less often.</p>
+
+  <h2>Method</h2>
+  <ul>
+    <li><b>SQL on Neon Postgres</b> (8 named queries): ticket-to-contact-to-resolution joins; the 72-hour breach rate per
+      1,000; the same rate for 24 hours to 7 days; median and 90th-percentile hours by issue type
+      (<code>percentile_cont</code>); repeat contact with <code>LAG</code>; an ageing heatmap; the open queue ranked with
+      <code>RANK()</code>; a weekly trend with <code>LAG</code> and a running total.</li>
+    <li><b>Python</b>: a pandas re-computation of the headline that must match the SQL, repeat-contact cohorts by month,
+      Tableau extracts and the chart below.</li>
+    <li><b>Escalation-risk score</b>: will a ticket still be open at 72 hours, judged at hour 24? Six yes/no signals,
+      logistic regression, shown as points. Trained on Oct–Nov tickets, tested on December ones.</li>
+  </ul>
+
+  <h2>Findings</h2>
+  <table>
+    <tr><th>Issue type</th><th class="n">Tickets</th><th class="n">Median hours</th><th class="n">90th pct hours</th><th class="n">Repeat contact</th></tr>
+    <tr><td>US stocks funds</td><td class="n">231</td><td class="n">140.9</td><td class="n">548.8</td><td class="n">94.4%</td></tr>
+    <tr><td>Missing holdings</td><td class="n">369</td><td class="n">107.1</td><td class="n">339.0</td><td class="n">93.0%</td></tr>
+    <tr><td>Account activation</td><td class="n">542</td><td class="n">65.1</td><td class="n">217.2</td><td class="n">87.1%</td></tr>
+    <tr><td>Stuck funds</td><td class="n">699</td><td class="n">64.7</td><td class="n">212.2</td><td class="n">87.0%</td></tr>
+    <tr><td>Login or PIN</td><td class="n">755</td><td class="n">13.8</td><td class="n">53.4</td><td class="n">50.3%</td></tr>
+    <tr><td>Other</td><td class="n">1,248</td><td class="n">10.1</td><td class="n">38.3</td><td class="n">44.3%</td></tr>
+  </table>
+  <p class="note">Hours to resolve count resolved tickets only, so open old tickets make the real tail longer.</p>
+  <ol>
+    <li><b>Stuck money is where tickets age.</b> 589 of every 1,000 stuck-money tickets were still open after 72 hours,
+      against 126 for other issues. A 7-day promise would still be missed on 296 of 1,000.</li>
+    <li><b>Aged tickets cost contacts.</b> Stuck-money tickets past 72 hours drew 5.06 customer contacts each, against
+      2.41 for those resolved inside 72 hours. Every chase is an agent touch and a worse experience.</li>
+    <li><b>Today's queue:</b> 180 tickets open, 124 of them stuck money; 77 stuck-money tickets are past 72 hours with
+      Rs 34,20,800 stuck; 99 of the 180 have missed their own next-update time (24 hours after the last agent reply).</li>
+    <li><b>The early signals help a little.</b> On December tickets the risk score's AUC is 0.704 against 0.669 for the
+      issue-type rule alone; of the 20% it flags first, 75.6% did breach, against 67.5% for the rule.</li>
+  </ol>
+
+  <div class="page"></div>
+  <img src="heatmap.png" alt="Heatmap of open tickets by issue type and age. US stocks funds has 23 open tickets older than 7 days; login and other have none.">
+  <p class="note">US stocks funds is the only issue type with more open tickets past 7 days (23) than under 3 days (8).</p>
+
+  <table>
+    <tr><th>Signal at hour 24</th><th class="n">Points</th></tr>
+    <tr><td>Money or shares are stuck</td><td class="n">10</td></tr>
+    <tr><td>No agent reply in 8 hours</td><td class="n">5</td></tr>
+    <tr><td>Rs 25,000 or more stuck</td><td class="n">4</td></tr>
+    <tr><td>Template reply in 24 hours</td><td class="n">2</td></tr>
+    <tr><td>Customer chased in 24 hours</td><td class="n">1</td></tr>
+    <tr><td>Started in chat</td><td class="n">0</td></tr>
+  </table>
+  <p class="note">Points are the model's log-odds x 10 (start at -10). A supervisor can add them up without the model.</p>
+
+  <h2>Recommendation</h2>
+  <ol>
+    <li><b>One ageing queue by issue type</b>, stuck money first, oldest and highest rupees next, flagged past 72 hours.
+      Owner: CX operations. Expected impact: the 77 stuck-money tickets past 72 hours become a named list each morning.
+      Test: run it in shadow mode for two weeks next to today's queue and compare the 72-hour rate per 1,000.</li>
+    <li><b>Show the customer the same state</b>: ticket age, owner team and a next-update time 24 hours after the last
+      reply, kept even when nothing is fixed. Owner: product owner for support in the app. Test: A/B on new
+      stuck-money tickets; success is fewer customer contacts per ticket (today 5.06 past 72 hours); guardrail is
+      no rise in the 72-hour rate.</li>
+    <li><b>Route by the hour-24 score</b>: tickets with no reply in 8 hours and money stuck go to a senior agent.
+      Owner: support team leads. Test: compare breach rates for flagged tickets routed vs not, for one month.</li>
+  </ol>
+
+  <h2>Product thinking</h2>
+  <p><b>Why this first:</b> it is the most repeated verified complaint (3 dated cases in December alone) and every case is
+  already timestamped in chat, email and callback systems, so it can be measured next week. <b>Success metric:</b>
+  median and 90th-percentile hours to resolve by issue type, and repeat-contact rate. <b>Guardrail:</b> no ticket
+  closed on a template reply; the share of template closures where the customer comes back is tracked. <b>Smallest
+  version:</b> one internal ageing screen plus a promised next-update time for the customer. <b>Trade-off:</b> a public
+  resolution SLA is a measurable promise Groww may not control (banks, RTAs, the US broker), so start with internal
+  ageing and an update promise, not a resolution guarantee.</p>
+
+  <h2>Limitations</h2>
+  <ul>
+    <li>Synthetic data: volumes, shares and resolution times are assumptions; the real rates will differ.</li>
+    <li>In the generator only template closures can reopen, so the template-closure guardrail shows a gap by construction; it is a metric to track, not a finding.</li>
+    <li>The risk score is learned from the same assumptions that made the data; it shows the method, not real predictive power.</li>
+    <li>No phone walk-through of the logged-in support flow; the journey comes from public reviews and help pages.</li>
+    <li>No cost per ticket is shown: I have no public figure for agent cost or grievance penalties, so the business case is stated in contacts and rupees stuck.</li>
+  </ul>
+
+  <h2>How I used AI</h2>
+  <p>Claude wrote the generator, the SQL, the model and the prototype from my plan. I checked the headline twice (SQL on
+  Neon and a separate pandas function must agree, enforced by a test), and ran three edge-case scenarios on Neon. One
+  correction: the first model gave "no agent reply in 24 hours" a negative weight, because almost every ticket gets a
+  first reply within a day; I changed the signal to 8 hours, which matches the chat-wait complaints.</p>
   <p class="note">Not affiliated with or endorsed by Groww.</p>
 </body>
 </html>

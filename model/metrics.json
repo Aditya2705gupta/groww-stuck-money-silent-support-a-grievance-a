@@ -1,0 +1,18 @@
+{
+  "train_tickets": 1388,
+  "test_tickets": 618,
+  "test_breach_rate": 0.542,
+  "baseline_auc": 0.669,
+  "model_auc": 0.704,
+  "top20_breach_rate_model": 0.756,
+  "top20_breach_rate_baseline": 0.675,
+  "points": {
+    "Money or shares are stuck": 10,
+    "Rs 25,000 or more stuck": 4,
+    "Started in chat": 0,
+    "No agent reply in 8 h": 5,
+    "Template reply in 24 h": 2,
+    "Customer chased in 24 h": 1
+  },
+  "intercept_points": -10
+}

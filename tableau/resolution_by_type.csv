@@ -1,0 +1,7 @@
+issue_type,stuck_money,owner_team,tickets,open_now,median_hours,p90_hours
+us_stocks_funds,True,US stocks ops,231,42,140.9,548.8
+missing_holdings,True,Demat ops,369,35,107.1,339.0
+activation,False,KYC ops,542,40,65.1,217.2
+stuck_funds,True,Payments ops,699,47,64.7,212.2
+login,False,App support,755,7,13.8,53.4
+other,False,Support desk,1248,9,10.1,38.3
